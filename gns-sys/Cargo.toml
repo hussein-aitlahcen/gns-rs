@@ -43,7 +43,7 @@ crate-type = ["rlib", "staticlib"]
 doctest = false
 
 [build-dependencies]
-bindgen = "0.70"
+bindgen = "0.72.1"
 cmake = "0.1"
 dircpy = "0.3"
 pkg-config = "0.3"
