@@ -128,7 +128,7 @@ checksum = "4bdf85a5bc8b49a7a104626cda0d7687a65acf630529b5486b88f92a0d1160c1"
 
 [[package]]
 name = "game-networking-sockets"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "bitflags",
  "crossbeam-queue",
@@ -138,7 +138,7 @@ dependencies = [
 
 [[package]]
 name = "game-networking-sockets-sys"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "bindgen",
  "cmake",

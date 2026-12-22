@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.1](https://github.com/hussein-aitlahcen/gns-rs/compare/game-networking-sockets-sys-v0.3.0...game-networking-sockets-sys-v0.3.1) - 2026-12-22
+
+### Fixed
+
+- widen clippy allows to ignore all warnings in generated code (by @debroejm) - #55
+- bump bindgen to 0.72.1 (by @debroejm) - #55
+
+### Contributors
+
+* @debroejm
+
 ## [0.2.1](https://github.com/hussein-aitlahcen/gns-rs/compare/game-networking-sockets-sys-v0.2.0...game-networking-sockets-sys-v0.2.1) - 2026-08-25
 
 ### Other
