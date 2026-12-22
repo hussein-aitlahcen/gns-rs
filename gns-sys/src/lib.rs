@@ -3,9 +3,7 @@
 #![allow(non_camel_case_types)]
 #![allow(dead_code)]
 // bindgen generates this file, so these lints do not apply to it.
-#![allow(clippy::missing_safety_doc)]
-#![allow(clippy::useless_transmute)]
-#![allow(clippy::too_many_arguments)]
-#![allow(clippy::missing_transmute_annotations)]
+#![allow(clippy::all)]
+#![allow(clippy::pedantic)]
 
 include!(concat!(env!("OUT_DIR"), "/bindings.rs"));
